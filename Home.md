@@ -1,1 +1,1 @@
-Welcome to the BarcodeItems wiki!
+BarcodeItems 기능과 세팅에 대한 위키입니다.
